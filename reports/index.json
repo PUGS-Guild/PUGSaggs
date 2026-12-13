@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.34.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261212-210211-38w4",
+      "title": "Gallagher Moonblade",
+      "commanders": [
+        "Gallagher Moonblade"
+      ],
+      "guild": {
+        "id": "37E9423C-3119-E511-8D0D-AC162DAE8ACD",
+        "name": "The Pug Group",
+        "tag": "PUGS"
+      },
+      "dateStart": "2026-12-13T02:02:11.000Z",
+      "dateEnd": "2026-12-13T04:00:08.179Z",
+      "dateLabel": "12/12/2026, 9:02:11 PM - 12/12/2026, 11:00:08 PM",
+      "url": "https://PUGS-Guild.github.io/PUGSaggs/?report=20261212-210211-38w4",
+      "publishedBy": "PUGS-Guild",
+      "summary": {
+        "borderlandsPct": 0.06666666666666667,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 14,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 1,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 76
+      }
+    },
     {
       "id": "20261205-214225-l9s7",
       "title": "Lileas Sunray",
